@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
+title: Bridge Analysis
+description: ENGRD 2020: Statics and Mechanics of Solids Design Project
 technologies:
   - MATLAB
   - Python
