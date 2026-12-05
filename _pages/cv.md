@@ -11,47 +11,56 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Mechanical Engineering student at Cornell University. Looking for summer internships.
 
 ---
 
 ## Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
-
+  Graduation: May 2029
+  
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
+- **Software:** Autodesk Fusion 360, Revit
 - **Programming:** Python, MATLAB  
 - **Tools:** 3D Printing, Laser Cutting  
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **ENGRI 1170 Battery-Powered Car**:  
+  *Design and construct a small battery-powered car optimized for speed and pulling force.*  
+  - Chose vehicle chassis dimensions, building materials, wheel dimensions, axle dimensions, and gearbox ratio
+  - Sketched and iterated over multiple designs to maximize traction for pulling while considering weight limits
+  - Created final design in Fusion 360 to calculate required dimensions for chassis, wheels, and axles
+  - Selected gearbox gear ratios to swap between trials to optimize performance   
+  - Employed time-management skills to meet deadlines when parts were delayed, using extra time to prototype
+  - Efficiently delegated work between group members based on availability and expertise
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- **Cornell OIE Peer Tutor**  
+  August 2026 to present  
+  - Tutored peers in calculus and physics  
+  - Achieved flexibility in participating in both 1-on-1 and group sessions
+  - Provided an inclusive environment to make tutees feel seen
+  - Utilized guiding questions to build confidence in tutees to think for themselves
+  - Reflected on feedback from fellow tutors to improve skills
 
 ---
 
 ## Achievements & Certifications
-- Certification, issuing organization, year  
+- NYS Seal of Biliteracy (Spanish), 2025  
+- NYS Seal of Civic Readiness, 2025
 
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Cornell University Big Red Marching Band (2025-present)
+- Cornell NiCE Comms Team (2025-present)
 
 ---
 
