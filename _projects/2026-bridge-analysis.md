@@ -106,8 +106,10 @@ From the data, member DF has both the greatest compressive load as well as the g
 
 ---
 **Calculation of Internal Loads**
+
 ![Truss calculations](/assets/images/Scratch%20Work.jpeg)
 ---
+
 |Material option|Elastic Modulus (GPa)|Yield stress (mPa)|Density (kg/m<sup>3</sup>)|
 |---|---|---|---|
 |Structural Steel (ASTM-A-36)|200|250|7680|
