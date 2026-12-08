@@ -4,8 +4,8 @@ title: Bridge Analysis
 description: ENGRD 2020 Statics and Mechanics of Solids Design Project
 technologies:
 featured: false   # change to true to always show this project on your home page
-image: 
-imagealt: 
+image: /assets/images/Warren.png
+imagealt: Warren truss design
 ---
 
 **Problem Statement**
@@ -104,6 +104,10 @@ The Warren Truss differs from the Pratt and Howe trusses because it does not uti
 
 From the data, member DF has both the greatest compressive load as well as the greatest overall load, so it would be considered in all analyses. Compared to the Pratt and Howe trusses, the maximum internal load decreased by about 23% for only a 2% increase in total member length. Therefore, the Warren truss will be utilized for the remainder of the analysis.
 
+---
+**Calculation of Internal Loads**
+![Truss calculations](/assets/images/Scratch%20Work.jpeg)
+---
 |Material option|Elastic Modulus (GPa)|Yield stress (mPa)|Density (kg/m<sup>3</sup>)|
 |---|---|---|---|
 |Structural Steel (ASTM-A-36)|200|250|7680|
@@ -127,7 +131,11 @@ All three materials are strong enough to withstand the maximum theoretical load 
 **Deflection Analysis**
 ---
 
-When considering deflection, the unit load method was utilized for calculating the deflection of pin E, the pin with the larges theoretical vertical deflection. The calculation involved summing the product of a member's length, its internal load under the proposed conditions, and its internal load when a unit load of 1 kN is applied at pin E for each member, then dividing the result by the elastic modulus, cross-section area, and magnitude of the unit load to obtain the deflection in the direction of the unit load. Using the given maximum deflection constraint, the minimum area for steel was calculated to be 31.5 mm<sup>2</sup>, and the minumum area for aluminum was calculated to be 86.30 mm<sup>2</sup>. Though the wood is only being considered for compressive loads, its minimum area for an entire truss was still calculated to be 525 mm<sup>2</sup>. These values show that all materials can withstand vertical deflection by a large margin, though it is notable that while steel is constrained by yield stress, aluminum and oak are constrained by vertical deflection.
+When considering deflection, the unit load method was utilized for calculating the deflection of pin E, the pin with the larges theoretical vertical deflection. The calculation involved summing the product of a member's length, its internal load under the proposed conditions, and its internal load when a unit load of 1 kN is applied at pin E for each member, then dividing the result by the elastic modulus, cross-section area, and magnitude of the unit load to obtain the deflection in the direction of the unit load (The values for the internal loads under the unit load were calculated using a simulation software, shown in the image below). 
+
+![Unit load analysis](/assets/images/Unit%20Load.png)
+
+Using the given maximum deflection constraint, the minimum area for steel was calculated to be 31.5 mm<sup>2</sup>, and the minumum area for aluminum was calculated to be 86.30 mm<sup>2</sup>. Though the wood is only being considered for compressive loads, its minimum area for an entire truss was still calculated to be 525 mm<sup>2</sup>. These values show that all materials can withstand vertical deflection by a significant margin, though it is notable that while steel is constrained by yield stress, aluminum and oak are constrained by vertical deflection.
 
 **Buckling Analysis**
 ---
@@ -152,15 +160,17 @@ Although some members of the truss could have smaller dimensions and still achie
 **Final Member Dimensions**
 ---
 
-Since the top chord of the truss has significant compressive loads, its cross-sections will remain as stated before, with 80 mm outer diameter and 60 mm inner diameter. The bottom chord only acts in tension and thus cannot buckle, so its cross section can simply be a 10 mm diameter solid aluminum cylinder, for a cross-section area of 78.54 mm<sup>2</sup>. For the diagonal members, two are in compression (less loading than the top chord) while the rest are in tension, so they can all be constructed as hollow aluminum cylinders, with outer diameter of 40 mm, inner diameter of 30 mm, and cross-section area of 549.78 mm<sup>2</sup>. Revisiting the vertical deflection analysis considering multiple cross-sections and materials yields a deflection of 11.73 mm, well within the 25 mm constraint. The total mass of the truss is 52.12 kg, the factor of safety against yielding is 3.37 with members CE and EG closest to yielding, and the factor of safety against buckling is 2.09 with member DF closest to buckling.
+Since the top chord of the truss has significant compressive loads, its cross-sections will remain as stated before, with 80 mm outer diameter and 60 mm inner diameter. The bottom chord only acts in tension and thus cannot buckle, so its cross section can simply be a 10 mm diameter solid aluminum cylinder with a cross-section area of 78.54 mm<sup>2</sup>. For the diagonal members, two are in compression (less loading than the top chord) while the rest are in tension, so they can all be constructed as hollow aluminum cylinders with outer diameter of 40 mm, inner diameter of 30 mm, and cross-section area of 549.78 mm<sup>2</sup>. Revisiting the vertical deflection analysis considering multiple cross-sections and materials yields a deflection of 11.73 mm, well within the 25 mm constraint. The total mass of the truss is 52.12 kg, the factor of safety against yielding is 3.37 with members CE and EG closest to yielding, and the factor of safety against buckling is 2.09 with member DF closest to buckling.
 
 |Member|Internal load (kN)|Material|Cross-section area (mm<sup>2</sup>)|
 |---|---|---|---|
 | AB/HI | -6.50 | Red oak | 2199.11 | 
-| AC/GI | 3.25 | Aluminum | 78.54 | 
-| BC/GH | 6.50 | Aluminum | 549.78 | 
+| AC/GI | +3.25 | Aluminum | 78.54 | 
+| BC/GH | +6.50 | Aluminum | 549.78 | 
 | BD/FH | -6.50 | Red oak | 2199.11 | 
 | CD/FG | -2.17 | Aluminum | 549.78 | 
-| CE/EG | 7.58 | Aluminum | 78.54 | 
-| DE/EF | 2.17 | Aluminum | 549.78 | 
+| CE/EG | +7.58 | Aluminum | 78.54 | 
+| DE/EF | +2.17 | Aluminum | 549.78 | 
 | DF | -8.66 | Red oak | 2199.11 | 
+
+![Final design](/assets/images/trussfinal.jpeg)
