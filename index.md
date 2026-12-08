@@ -4,4 +4,4 @@ title: Home
 ---
 
 ## About me
-Interested in renewable energy. Looking for summer internships.
+Interested in sustainable energy. Looking for summer internships.
