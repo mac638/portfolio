@@ -108,6 +108,7 @@ From the data, member DF has both the greatest compressive load as well as the g
 **Calculation of Internal Loads**
 
 ![Truss calculations](/assets/images/Scratch%20Work.jpeg)
+
 ---
 
 |Material option|Elastic Modulus (GPa)|Yield stress (mPa)|Density (kg/m<sup>3</sup>)|
@@ -115,6 +116,7 @@ From the data, member DF has both the greatest compressive load as well as the g
 |Structural Steel (ASTM-A-36)|200|250|7680|
 |Aluminum (Alloy-2024-T4)|73|325|2800|
 |Red Oak|12| 47*|700|
+
 *Values for yield stress of wood parallel to the grain were only well-documented for compression, so Red Oak will only be considered for compressive loads in the final design, as wood is generally stronger in compression than tension.
 
 **Yield Stress Analysis**
